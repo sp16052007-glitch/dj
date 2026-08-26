@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Modern responsive website built with pure HTML and CSS">
+    <title>Nova — Modern Digital Platform</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="header">
+    <div class="container nav">
+
+        <a href="#" class="logo">
+            <span class="logo-icon">N</span>
+            <span>NOVA</span>
+        </a>
+
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="nav-buttons">
+            <a href="#" class="login">Log in</a>
+            <a href="#contact" class="btn btn-small">Get Started</a>
+        </div>
+
+    </div>
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<main>
+
+<section class="hero" id="home">
+
+    <div class="container hero-grid">
+
+        <div class="hero-content">
+
+            <div class="badge">
+                <span class="dot"></span>
+                The future starts here
+            </div>
+
+            <h1>
+                Build something
+                <span>extraordinary.</span>
+            </h1>
+
+            <p class="hero-text">
+                Nova is a modern digital platform designed to help
+                ambitious people and businesses turn ideas into
+                powerful digital experiences.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#pricing" class="btn">Get Started →</a>
+                <a href="#features" class="btn btn-outline">Explore Features</a>
+            </div>
+
+            <div class="hero-trust">
+                <div class="avatars">
+                    <span>A</span>
+                    <span>B</span>
+                    <span>C</span>
+                    <span>D</span>
+                </div>
+
+                <div>
+                    <strong>10,000+</strong>
+                    <small>Happy users worldwide</small>
+                </div>
+            </div>
+
+        </div>
+
+
+        <div class="hero-visual">
+
+            <div class="dashboard-card">
+
+                <div class="dashboard-top">
+                    <div>
+                        <span class="muted">Total Revenue</span>
+                        <h3>$48,294.00</h3>
+                    </div>
+
+                    <span class="growth">+24.8%</span>
+                </div>
+
+                <div class="chart">
+
+                    <div class="chart-labels">
+                        <span>$50k</span>
+                        <span>$40k</span>
+                        <span>$30k</span>
+                        <span>$20k</span>
+                        <span>$10k</span>
+                    </div>
+
+                    <div class="bars">
+                        <i style="height:35%"></i>
+                        <i style="height:48%"></i>
+                        <i style="height:42%"></i>
+                        <i style="height:63%"></i>
+                        <i style="height:55%"></i>
+                        <i style="height:72%"></i>
+                        <i style="height:67%"></i>
+                        <i style="height:85%"></i>
+                        <i style="height:78%"></i>
+                        <i style="height:94%"></i>
+                    </div>
+
+                </div>
+
+                <div class="dashboard-bottom">
+                    <span>Jan</span>
+                    <span>Feb</span>
+                    <span>Mar</span>
+                    <span>Apr</span>
+                    <span>May</span>
+                    <span>Jun</span>
+                    <span>Jul</span>
+                    <span>Aug</span>
+                    <span>Sep</span>
+                    <span>Oct</span>
+                </div>
+
+            </div>
+
+            <div class="floating-card floating-one">
+                <span class="check">✓</span>
+                <div>
+                    <strong>Task completed</strong>
+                    <small>Just now</small>
+                </div>
+            </div>
+
+            <div class="floating-card floating-two">
+                <strong>+32.5%</strong>
+                <small>Growth this month</small>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= LOGOS ================= -->
+
+<section class="logos-section">
+    <div class="container">
+
+        <p>TRUSTED BY INNOVATIVE TEAMS</p>
+
+        <div class="logos">
+            <span>Vertex</span>
+            <span>ORBIT</span>
+            <span>APEX</span>
+            <span>Cloudify</span>
+            <span>NEURAL</span>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ================= FEATURES ================= -->
+
+<section class="section" id="features">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-tag">FEATURES</span>
+
+            <h2>
+                Everything you need to
+                <span>move faster.</span>
+            </h2>
+
+            <p>
+                Powerful tools designed to simplify your workflow,
+                improve productivity and help you achieve more.
+            </p>
+
+        </div>
+
+
+        <div class="features-grid">
+
+            <article class="feature-card large">
+                <div class="feature-icon purple">✦</div>
+
+                <h3>Smart Analytics</h3>
+
+                <p>
+                    Turn your data into meaningful insights with
+                    beautiful analytics and real-time reporting.
+                </p>
+
+                <div class="mini-chart">
+                    <div style="height:35%"></div>
+                    <div style="height:50%"></div>
+                    <div style="height:40%"></div>
+                    <div style="height:70%"></div>
+                    <div style="height:60%"></div>
+                    <div style="height:85%"></div>
+                    <div style="height:75%"></div>
+                </div>
+            </article>
+
+
+            <article class="feature-card">
+                <div class="feature-icon blue">⚡</div>
+
+                <h3>Lightning Fast</h3>
+
+                <p>
+                    Optimized performance that keeps your workflow
+                    fast and responsive.
+                </p>
+            </article>
+
+
+            <article class="feature-card">
+                <div class="feature-icon green">✓</div>
+
+                <h3>Easy Collaboration</h3>
+
+                <p>
+                    Bring your entire team together and collaborate
+                    without unnecessary complexity.
+                </p>
+            </article>
+
+
+            <article class="feature-card">
+                <div class="feature-icon orange">◆</div>
+
+                <h3>Secure by Design</h3>
+
+                <p>
+                    Your information is protected with modern
+                    security practices.
+                </p>
+            </article>
+
+
+            <article class="feature-card large">
+                <div class="feature-icon pink">↗</div>
+
+                <h3>Scale Without Limits</h3>
+
+                <p>
+                    Start small and grow confidently. Nova is built
+                    to support projects of every size.
+                </p>
+
+                <div class="progress-wrapper">
+                    <div class="progress-label">
+                        <span>Performance</span>
+                        <strong>94%</strong>
+                    </div>
+
+                    <div class="progress">
+                        <span></span>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ABOUT ================= -->
+
+<section class="about section" id="about">
+
+    <div class="container about-grid">
+
+        <div class="about-visual">
+
+            <div class="about-window">
+
+                <div class="window-header">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <div class="window-content">
+
+                    <div class="code-line short"></div>
+                    <div class="code-line long"></div>
+                    <div class="code-line medium"></div>
+                    <br>
+                    <div class="code-line long"></div>
+                    <div class="code-line short"></div>
+                    <div class="code-line medium"></div>
+                    <div class="code-line long"></div>
+
+                    <div class="code-box">
+                        <div></div>
+                        <div></div>
+                        <div></div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="about-content">
+
+            <span class="section-tag">WHY NOVA?</span>
+
+            <h2>
+                Designed for people
+                who <span>think bigger.</span>
+            </h2>
+
+            <p>
+                We believe technology should make complicated things
+                simple. Nova combines powerful functionality with
+                an intuitive interface so you can focus on what
+                actually matters.
+            </p>
+
+            <ul class="check-list">
+                <li><span>✓</span> Simple and intuitive interface</li>
+                <li><span>✓</span> Powerful tools for modern teams</li>
+                <li><span>✓</span> Reliable performance</li>
+                <li><span>✓</span> Flexible plans for every stage</li>
+            </ul>
+
+            <a href="#" class="text-link">Learn more about us →</a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SERVICES ================= -->
+
+<section class="section services" id="services">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-tag">OUR SERVICES</span>
+
+            <h2>
+                Built to solve
+                <span>real problems.</span>
+            </h2>
+
+            <p>
+                From strategy to execution, our platform gives you
+                everything required to build better.
+            </p>
+
+        </div>
+
+
+        <div class="services-grid">
+
+            <article class="service">
+                <span class="service-number">01</span>
+                <h3>Product Strategy</h3>
+                <p>
+                    Transform ideas into clear strategies and
+                    actionable roadmaps.
+                </p>
+                <a href="#">Explore →</a>
+            </article>
+
+            <article class="service">
+                <span class="service-number">02</span>
+                <h3>Design & Experience</h3>
+                <p>
+                    Create intuitive and engaging experiences
+                    that people love to use.
+                </p>
+                <a href="#">Explore →</a>
+            </article>
+
+            <article class="service">
+                <span class="service-number">03</span>
+                <h3>Development</h3>
+                <p>
+                    Build fast, scalable and reliable digital
+                    products for the modern web.
+                </p>
+                <a href="#">Explore →</a>
+            </article>
+
+            <article class="service">
+                <span class="service-number">04</span>
+                <h3>Growth & Analytics</h3>
+                <p>
+                    Measure performance and discover new
+                    opportunities for growth.
+                </p>
+                <a href="#">Explore →</a>
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= STATS ================= -->
+
+<section class="stats">
+
+    <div class="container stats-grid">
+
+        <div class="stat">
+            <strong>10K+</strong>
+            <span>Active Users</span>
+        </div>
+
+        <div class="stat">
+            <strong>98%</strong>
+            <span>Customer Satisfaction</span>
+        </div>
+
+        <div class="stat">
+            <strong>45+</strong>
+            <span>Countries</span>
+        </div>
+
+        <div class="stat">
+            <strong>24/7</strong>
+            <span>Support</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PRICING ================= -->
+
+<section class="section" id="pricing">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-tag">PRICING</span>
+
+            <h2>
+                Simple pricing.
+                <span>Powerful results.</span>
+            </h2>
+
+            <p>
+                Choose a plan that works for you. Upgrade whenever
+                you need.
+            </p>
+
+        </div>
+
+
+        <div class="pricing-grid">
+
+            <article class="price-card">
+
+                <span class="plan">STARTER</span>
+
+                <h3>Free</h3>
+
+                <p>For individuals getting started.</p>
+
+                <div class="price">
+                    $0 <small>/month</small>
+                </div>
+
+                <a href="#" class="price-btn">Get Started</a>
+
+                <ul>
+                    <li>✓ Basic analytics</li>
+                    <li>✓ 3 projects</li>
+                    <li>✓ Community support</li>
+                    <li>✓ 1 GB storage</li>
+                </ul>
+
+            </article>
+
+
+            <article class="price-card popular">
+
+                <div class="popular-label">MOST POPULAR</div>
+
+                <span class="plan">PRO</span>
+
+                <h3>$29</h3>
+
+                <p>For professionals and growing teams.</p>
+
+                <div class="price">
+                    $29 <small>/month</small>
+                </div>
+
+                <a href="#" class="price-btn primary">Start Free Trial</a>
+
+                <ul>
+                    <li>✓ Advanced analytics</li>
+                    <li>✓ Unlimited projects</li>
+                    <li>✓ Priority support</li>
+                    <li>✓ 50 GB storage</li>
+                    <li>✓ Team collaboration</li>
+                </ul>
+
+            </article>
+
+
+            <article class="price-card">
+
+                <span class="plan">BUSINESS</span>
+
+                <h3>$79</h3>
+
+                <p>For organizations that need more.</p>
+
+                <div class="price">
+                    $79 <small>/month</small>
+                </div>
+
+                <a href="#" class="price-btn">Contact Sales</a>
+
+                <ul>
+                    <li>✓ Everything in Pro</li>
+                    <li>✓ Advanced permissions</li>
+                    <li>✓ Dedicated support</li>
+                    <li>✓ Unlimited storage</li>
+                    <li>✓ Custom integrations</li>
+                </ul>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= TESTIMONIAL ================= -->
+
+<section class="testimonial-section">
+
+    <div class="container">
+
+        <div class="testimonial">
+
+            <span class="quote">“</span>
+
+            <blockquote>
+                Nova completely changed the way our team works.
+                We moved from scattered tools to one simple platform
+                and our productivity improved dramatically.
+            </blockquote>
+
+            <div class="person">
+
+                <div class="person-avatar">JD</div>
+
+                <div>
+                    <strong>James Davis</strong>
+                    <span>Founder, Vertex Labs</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CTA ================= -->
+
+<section class="cta" id="contact">
+
+    <div class="container">
+
+        <div class="cta-box">
+
+            <div>
+                <span class="section-tag">GET STARTED</span>
+
+                <h2>
+                    Ready to build
+                    <span>something great?</span>
+                </h2>
+
+                <p>
+                    Join thousands of people already building the
+                    future with Nova.
+                </p>
+            </div>
+
+            <a href="#" class="btn white">
+                Start Building →
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="container footer-grid">
+
+        <div class="footer-brand">
+
+            <a href="#" class="logo">
+                <span class="logo-icon">N</span>
+                <span>NOVA</span>
+            </a>
+
+            <p>
+                Building better digital experiences for ambitious
+                people and teams.
+            </p>
+
+            <div class="socials">
+                <a href="#">𝕏</a>
+                <a href="#">in</a>
+                <a href="#">◎</a>
+                <a href="#">◉</a>
+            </div>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h4>Product</h4>
+
+            <a href="#">Features</a>
+            <a href="#">Pricing</a>
+            <a href="#">Integrations</a>
+            <a href="#">Changelog</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h4>Company</h4>
+
+            <a href="#">About</a>
+            <a href="#">Careers</a>
+            <a href="#">Blog</a>
+            <a href="#">Contact</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h4>Resources</h4>
+
+            <a href="#">Documentation</a>
+            <a href="#">Help Center</a>
+            <a href="#">Community</a>
+            <a href="#">API</a>
+
+        </div>
+
+    </div>
+
+
+    <div class="container footer-bottom">
+
+        <span>© 2026 Nova. All rights reserved.</span>
+
+        <div>
+            <a href="#">Privacy</a>
+            <a href="#">Terms</a>
+            <a href="#">Cookies</a>
+        </div>
+
+    </div>
+
+</footer>
+
+</body>
+</html>
